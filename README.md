@@ -6,6 +6,37 @@ a fully wired tooling setup: [uv](https://docs.astral.sh/uv/) for dependency
 management, [ruff](https://docs.astral.sh/ruff/) for linting and formatting,
 [mypy](https://mypy.readthedocs.io/) for type checking, and `pytest` for tests.
 
+<!-- TEMPLATE:START -->
+## Create a new project from this template
+
+This repository is a
+[GitHub template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+
+1. Click **Use this template → Create a new repository** on GitHub, or run:
+
+```bash
+gh repo create my-app --template baptiste-bonnaudet/python-boilerplate --private --clone
+```
+
+2. From the cloned repository, rename the package in one step:
+
+```bash
+make init name=my_app
+```
+
+This renames the `boilerplate` package to `my_app` (deriving a `My App` display
+name), rewrites every reference across the project, and then removes the
+bootstrap bits, this section, the `init` target, and `scripts/init.sh`, so your
+new project starts clean.
+
+3. Install dependencies and run it:
+
+```bash
+make install
+make run
+```
+
+<!-- TEMPLATE:END -->
 ## Requirements
 
 - [uv](https://docs.astral.sh/uv/getting-started/installation/)

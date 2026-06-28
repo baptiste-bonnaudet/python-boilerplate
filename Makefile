@@ -5,6 +5,12 @@ help: ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) \
 		| awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-12s\033[0m %s\n", $$1, $$2}'
 
+# >>> template-init >>>
+.PHONY: init
+init: ## Rename the package for a new project (usage: make init name=my_app)
+	@scripts/init.sh "$(name)"
+# <<< template-init <<<
+
 install: ## Create the virtualenv and install all dependencies
 	uv sync
 
