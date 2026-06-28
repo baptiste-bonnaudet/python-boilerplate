@@ -75,6 +75,13 @@ make run         # run the app
 make docker      # build the Docker image
 ```
 
+<!-- TEMPLATE:START -->
+The `Makefile` also exposes a template-only `make init name=my_app` target that
+renames the package for a new project (see
+[Create a new project from this template](#create-a-new-project-from-this-template)).
+It removes itself once run.
+
+<!-- TEMPLATE:END -->
 Or call the tools directly via uv, e.g. `uv run pytest`.
 
 ### Pre-commit hooks
