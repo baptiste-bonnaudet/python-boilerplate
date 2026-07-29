@@ -84,6 +84,15 @@ It removes itself once run.
 <!-- TEMPLATE:END -->
 Or call the tools directly via uv, e.g. `uv run pytest`.
 
+### Dev container
+
+`.devcontainer/` defines an isolated environment with the full toolchain and a
+default-deny egress firewall, so agent-driven sessions can run without permission
+prompts while confined to this repo and a known set of domains. Open the repo in
+VS Code and choose **Reopen in Container**. Add your project's own domains to
+`ALLOWED_DOMAINS` in `.devcontainer/project-firewall.sh` before relying on the
+network. See [.devcontainer/README.md](.devcontainer/README.md).
+
 ### Pre-commit hooks
 
 ```bash
