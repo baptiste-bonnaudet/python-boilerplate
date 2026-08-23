@@ -15,7 +15,7 @@ classifiers = [
 ]
 dependencies = [
     "google-cloud-logging>=3.11",
-    "python-json-logger>=3.1",
+    "python-json-logger>=4.2.0",
 ]
 
 [project.urls]
